@@ -4,6 +4,10 @@ All notable changes to Torvia are documented here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
+## [0.2.0-rc.1] - 2026-12-11
+
+Release candidate for 0.2.0: switch Web UIs from Settings, a reworked RSS page (feed names, automation switches, category and tag pickers for download rules, a preview of what a rule matches) and one layout for every full page.
+
 ### Added
 - **Switch Web UIs from Torvia:** *Settings → Web UI* can turn the alternative Web UI off (back to qBittorrent's built-in Web UI) or point qBittorrent at another Web UI folder, such as VueTorrent. Before saving a folder, Torvia asks qBittorrent whether it really holds a Web UI (`public/index.html`): a wrong folder would make every page fail to load. It then shows how to come back, saves and reloads the page into the new Web UI. Until now the only way out of Torvia was qBittorrent's desktop app or its config file.
 - **RSS automation switches:** the RSS page has *Fetch feeds automatically* and *Download matching articles automatically* (also in *Settings → RSS*, with the refresh interval). Turning on automatic downloading asks first: qBittorrent then immediately downloads every unread article that an enabled rule matches.
@@ -108,7 +112,8 @@ First public preview. A complete alternative WebUI for qBittorrent 5.0 or newer:
 - Speed history charts start when the page opens; qBittorrent does not provide history.
 - System notifications need HTTPS or localhost; over plain HTTP only in-page messages are available.
 
-[Unreleased]: https://github.com/SamerBerjawi/torvia/compare/v0.1.3...HEAD
+[Unreleased]: https://github.com/yiichou/TorVia/compare/v0.2.0-rc.1...HEAD
+[0.2.0-rc.1]: https://github.com/yiichou/TorVia/releases/tag/v0.2.0-rc.1
 [0.1.3]: https://github.com/SamerBerjawi/torvia/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/SamerBerjawi/torvia/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/SamerBerjawi/torvia/compare/v0.1.0...v0.1.1
