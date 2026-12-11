@@ -4,9 +4,9 @@ All notable changes to Torvia are documented here. The format follows [Keep a Ch
 
 ## [Unreleased]
 
-## [0.2.0-rc.1] - 2026-12-11
+## [0.2.0] - 2026-12-11
 
-Release candidate for 0.2.0: switch Web UIs from Settings, a reworked RSS page (feed names, automation switches, category and tag pickers for download rules, a preview of what a rule matches) and one layout for every full page.
+Switch Web UIs from Settings, a reworked RSS page (feed names, automation switches, category and tag pickers for download rules, a preview of what a rule matches) and one layout for every full page. No changes since 0.2.0-rc.1.
 
 ### Added
 - **Switch Web UIs from Torvia:** *Settings → Web UI* can turn the alternative Web UI off (back to qBittorrent's built-in Web UI) or point qBittorrent at another Web UI folder, such as VueTorrent. Before saving a folder, Torvia asks qBittorrent whether it really holds a Web UI (`public/index.html`): a wrong folder would make every page fail to load. It then shows how to come back, saves and reloads the page into the new Web UI. Until now the only way out of Torvia was qBittorrent's desktop app or its config file.
@@ -22,6 +22,10 @@ Release candidate for 0.2.0: switch Web UIs from Settings, a reworked RSS page (
 - Download rules: the category and save path you chose were silently ignored. qBittorrent 5 reads them from a newer part of the rule, which Torvia didn't write; it does now.
 - A feed added while automatic fetching is off stayed empty until you pressed *Refresh*: Torvia now fetches it once when it's added, and shows new articles within seconds instead of at the next 20-second check.
 - The *Download rules* editor was squeezed into a narrow column with oversized fields; it now uses the page width, with the preview beside the form.
+
+## [0.2.0-rc.1] - 2026-12-11
+
+Release candidate for 0.2.0, with the same changes.
 
 ## [0.1.3] - 2026-11-15
 
@@ -112,7 +116,8 @@ First public preview. A complete alternative WebUI for qBittorrent 5.0 or newer:
 - Speed history charts start when the page opens; qBittorrent does not provide history.
 - System notifications need HTTPS or localhost; over plain HTTP only in-page messages are available.
 
-[Unreleased]: https://github.com/yiichou/TorVia/compare/v0.2.0-rc.1...HEAD
+[Unreleased]: https://github.com/yiichou/TorVia/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/yiichou/TorVia/compare/v0.2.0-rc.1...v0.2.0
 [0.2.0-rc.1]: https://github.com/yiichou/TorVia/releases/tag/v0.2.0-rc.1
 [0.1.3]: https://github.com/SamerBerjawi/torvia/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/SamerBerjawi/torvia/compare/v0.1.1...v0.1.2
